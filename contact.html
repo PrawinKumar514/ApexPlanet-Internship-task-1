@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Prawin Kumar C | Let's collaborate</title>
+  <meta name="description" content="Get in touch with Prawin Kumar C for collaborations, freelance work, or just a friendly chat. Send a message using the accessible form.">
+  <meta name="keywords" content="Contact, Frontend Developer, Hire, Freelance">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="logo"><a href="index.html">Prawin<span>Kumar</span></a></div>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Switch between light and dark mode">
+        <i class="fas fa-sun"></i>
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-form-wrapper glass-card fade-in-up">
+          <h1 id="contact-heading">Let's <span>Connect</span></h1>
+          <p>Have a project in mind? Send me a message!</p>
+          <form id="contactForm" action="#" method="POST" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your name" aria-required="true" required aria-label="Your full name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" aria-required="true" required aria-label="Email address">
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <input type="text" id="subject" name="subject" placeholder="Collaboration / Freelance" required aria-label="Message subject">
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your ideas..." required aria-label="Your message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+            <div id="form-feedback" class="form-feedback" role="alert"></div>
+          </form>
+        </div>
+        <aside class="contact-info glass-card fade-in-up" aria-label="Contact details and social links">
+          <h2>Get in touch</h2>
+          <ul class="contact-details" role="list">
+            <li><i class="fas fa-phone-alt"></i> <span>+91 96770 74848</span></li>
+            <li><i class="fas fa-envelope"></i> <span>prawinkumar514@gmail.com</span></li>
+            <li><i class="fas fa-map-marker-alt"></i> <span>Chennai, India</span></li>
+          </ul>
+          <div class="social-links" aria-label="Social media channels">
+            <a href="https://github.com/PrawinKumar514" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/prawin-kumar-974a2334b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://x.com/Prawinkumar514" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+          <div class="availability"><i class="fas fa-clock"></i> Response within 24h</div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand"><p>Prawin Kumar C — Creative Frontend Developer</p></div>
+      <div class="footer-social"><a href="https://github.com/PrawinKumar514" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/prawin-kumar-974a2334b" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a><a href="https://x.com/Prawinkumar514" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a></div>
+      <p class="copyright">&copy; 2025 Prawin Kumar C. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  <script src="js/script.js"></script>
+</body>
+</html>
